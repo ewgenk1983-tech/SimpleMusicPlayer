@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Плеер</string>
+    <string name="no_tracks">Музыка на устройстве не найдена</string>
+    <string name="no_permission">Нужен доступ к аудиофайлам.\nРазрешите его в настройках приложения.</string>
+    <string name="loading">Поиск музыки…</string>
+    <string name="nothing_playing">Выберите трек</string>
+    <string name="unknown_artist">Неизвестный исполнитель</string>
+    <string name="equalizer">Эквалайзер</string>
+    <string name="eq_enable">Включить</string>
+    <string name="eq_custom">Свои настройки</string>
+    <string name="eq_reset">Сброс</string>
+    <string name="done">Готово</string>
+    <string name="eq_unavailable">Эквалайзер недоступен на этом устройстве</string>
+</resources>
